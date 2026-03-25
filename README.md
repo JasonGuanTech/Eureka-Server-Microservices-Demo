@@ -215,4 +215,3 @@ Gateway path rewrite is already configured:
 - Users controller: `photoapp-apiusers/src/main/java/com/appdeveloperblog/photoapp/api/users/photoapp_apiusers/users/ui/controllers/UserController.java`
 - Users security config: `photoapp-apiusers/src/main/java/com/appdeveloperblog/photoapp/api/users/photoapp_apiusers/users/security/WebSecurity.java`
 - Account controller: `photoappapi-accountmanagement/src/main/java/com/appdeveloperblog/photoapp/api/account/photoappapi_accountmanagement/ui/controllers/AccountController.java`
-# Eureka-Server-Microservices-Demo
