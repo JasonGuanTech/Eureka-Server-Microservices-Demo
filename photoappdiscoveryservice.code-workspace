@@ -1,0 +1,21 @@
+{
+  "folders": [
+	{
+		"path": "photoappdiscoveryservice"
+	},
+	{
+		"path": "photoapp-apiusers"
+	},
+	{
+		"name": "photoappapi-accountmanagement",
+		"path": "photoappapi-accountmanagement"
+	},
+	{
+		"name": "api-gateway",
+		"path": "api-gateway"
+	}
+],
+  "settings": {
+    "java.configuration.updateBuildConfiguration": "interactive"
+  }
+}
